@@ -5,6 +5,14 @@ Zero-dependency ComfyUI custom nodes for [vflow.live](https://vflow.live/):
 2. **`VFlowLegalFrames`** — Automatically snap duration, FPS, width, and height to exact temporal strides (`8n+1` & `32px` for **LTX-2.5**, `4n+1` & `16px` for **Wan 3.0 / Wan 2.2 / HunyuanVideo**).
 
 ## Install
+
+### Option 1: ComfyUI Registry / ComfyUI-Manager (Recommended)
+```bash
+comfy node install comfyui-vflow-prompts
+```
+Official Registry page: https://registry.comfy.org/publishers/vflowlive/nodes/comfyui-vflow-prompts
+
+### Option 2: Manual Git Clone
 ```bash
 cd ComfyUI/custom_nodes
 git clone https://github.com/hao11703/ComfyUI-vflow-prompts.git
