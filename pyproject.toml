@@ -1,0 +1,13 @@
+[project]
+name = "comfyui-vflow-prompts"
+description = "Search 15,171 verified playable AI video prompts & compute exact 8n+1 (LTX-2.5) / 4n+1 (Wan 3.0) legal video frames inside ComfyUI. Zero API key."
+version = "1.0.0"
+license = { text = "MIT" }
+
+[project.urls]
+Homepage = "https://vflow.live/mcp/"
+Repository = "https://github.com/hao11703/ComfyUI-vflow-prompts"
+
+[tool.comfy]
+PublisherId = "vflowlive"
+DisplayName = "vflow.live AI Video Prompts & Legal Frames"
